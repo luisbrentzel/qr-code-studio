@@ -1,2 +1,2 @@
-{"name":"QR Code Studio","short_name":"QR Studio","lang":"pt-BR","start_url":"./","display":"standalone","background_color":"#f2f3f7","theme_color":"#0a66d8",
+{"name":"EasyQR","short_name":"EasyQR","lang":"pt-BR","start_url":"./","display":"standalone","background_color":"#F5F7F9","theme_color":"#006BFE",
 "icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]}
